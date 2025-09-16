@@ -1,0 +1,98 @@
+POST http://localhost:8090/api/v1/auth/login
+Content-Type: application/json
+Content-Length: 60
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+Cookie: JSESSIONID=427FB88875AF492BF6C530999AF6E9F9
+
+{
+  "email": "rajeshcmr19@gmail.com",
+  "password": "raju"
+}
+
+<> 2025-09-02T233828.200.json
+
+###
+
+POST http://localhost:8090/api/v1/auth/verify-otp
+Content-Type: application/json
+Content-Length: 57
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+Cookie: JSESSIONID=427FB88875AF492BF6C530999AF6E9F9
+
+{
+  "email": "rajeshcmr19@gmail.com",
+  "otp": "247766"
+}
+
+<> 2025-09-02T233707.400.json
+
+###
+
+POST http://localhost:8090/api/v1/auth/resend-otp
+Content-Type: application/json
+Content-Length: 39
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+Cookie: JSESSIONID=427FB88875AF492BF6C530999AF6E9F9
+
+{
+  "email": "rajeshcmr19@gmail.com"
+
+}
+
+<> 2025-09-02T233650.200.json
+
+###
+
+POST http://localhost:8090/api/v1/auth/resend-otp
+Content-Type: application/json
+Content-Length: 40
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "email": "rajeshcmr19@gmail.com",
+
+}
+
+###
+
+POST http://localhost:8090/api/v1/auth/verify-otp
+Content-Type: application/json
+Content-Length: 57
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "email": "rajeshcmr19@gmail.com",
+  "otp": "200499"
+}
+
+<> 2025-09-02T233556.400.json
+
+###
+
+POST http://localhost:8090/api/v1/auth/register
+Content-Type: application/json
+Content-Length: 84
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+"email": "rajeshcmr19@gmail.com",
+  "password": "raju",
+  "username": "raju2003"
+}
+
+<> 2025-09-02T233329.200.txt
+
+###
+
